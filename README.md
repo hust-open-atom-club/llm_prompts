@@ -1,0 +1,2 @@
+# llm_prompts
+用于给LLM使用完成特定任务的专用prompts集
